@@ -4,62 +4,206 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Human Performance and Robotics Lab | CSULB</title>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@200;300;400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <div id="site-header"></div>
 
 <main id="main">
-  <!-- HERO: video in the middle, bubbles around it -->
+  <!-- HERO: headline, then the stage with photo circles, flowing lines and play button -->
   <section class="hero">
-    <div class="wrap">
-      <h1>Human Performance and Robotics Laboratory</h1>
-      <p class="lead">Placeholder tagline: one sentence about the lab's mission goes here.</p>
-      <div class="stage">
-        <!-- VIDEO PLACEHOLDER: replace this div with the lab video later -->
-        <div class="video" role="img" aria-label="Lab video coming soon">
-          <div>
-            <div class="play" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#fff"/></svg>
-            </div>
-            Lab video coming soon
-          </div>
-        </div>
-        <!-- BUBBLES: each links to a page; change the words or links anytime -->
-        <a class="bubble b1" href="research.html">Biomechanics</a>
-        <a class="bubble b2" href="research.html">Robotics</a>
-        <a class="bubble b3" href="people.html">Our team</a>
-        <a class="bubble b4" href="publications.html">Publications</a>
-        <a class="bubble b5" href="about.html">About</a>
+    <h1>Placeholder headline about the lab's mission</h1>
+
+    <div class="stage">
+      <!-- Flowing lines (same 1200 x 820 grid as the stage, so they always line up) -->
+      <svg class="lines" viewBox="0 0 1200 820" aria-hidden="true">
+        <path d="M320 460 C 430 330, 480 250, 600 250 S 860 330, 1000 360" stroke="#8c1515"/>
+        <path d="M325 440 C 440 330, 490 285, 600 285 S 880 310, 1000 300" stroke="#b6b1a9"/>
+        <path d="M315 480 C 430 360, 490 268, 600 268 S 860 300, 990 330" stroke="#2e2d29"/>
+        <path d="M330 330 C 440 400, 490 510, 600 510 S 880 420, 980 200" stroke="#8c1515"/>
+        <path d="M330 380 C 440 450, 490 480, 600 480 S 900 420, 990 260" stroke="#53565a"/>
+        <path d="M0 700 C 120 640, 220 560, 300 500" stroke="#53565a"/>
+      </svg>
+
+      <!-- Phone-only lines (used by the phone layout in style.css) -->
+      <svg class="lines lines-m" viewBox="0 0 930 1290" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 210 C 120 170, 330 160, 430 255" stroke="#53565a"/>
+        <path d="M0 320 C 120 350, 170 120, 250 140 S 360 230, 430 260" stroke="#8c1515"/>
+        <path d="M270 980 C 400 1010, 470 960, 560 900 S 760 960, 840 900 S 900 760, 930 760" stroke="#8c1515"/>
+        <path d="M300 1035 C 420 1020, 520 920, 600 890 S 800 870, 930 870" stroke="#2e2d29"/>
+      </svg>
+
+      <!-- Pink wavy circle -->
+      <svg class="waves" viewBox="0 0 200 200" aria-hidden="true">
+        <defs><clipPath id="waveCircle"><circle cx="100" cy="100" r="98"/></clipPath></defs>
+        <g clip-path="url(#waveCircle)" fill="none" stroke="#c74a4a" stroke-width="1.5">
+          <path d="M0 8 q12.5 -8 25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0"/>
+          <path d="M0 24 q12.5 -8 25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0"/>
+          <path d="M0 40 q12.5 -8 25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0"/>
+          <path d="M0 56 q12.5 -8 25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0"/>
+          <path d="M0 72 q12.5 -8 25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0"/>
+          <path d="M0 88 q12.5 -8 25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0"/>
+          <path d="M0 104 q12.5 -8 25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0"/>
+          <path d="M0 120 q12.5 -8 25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0"/>
+          <path d="M0 136 q12.5 -8 25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0"/>
+          <path d="M0 152 q12.5 -8 25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0"/>
+          <path d="M0 168 q12.5 -8 25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0"/>
+          <path d="M0 184 q12.5 -8 25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0"/>
+        </g>
+      </svg>
+
+      <!-- PHOTO CIRCLES: placeholders. Add a photo with style="--photo:url('images/your-photo.jpg')" -->
+      <div class="circle c-right-big"><span>Photo placeholder</span></div>
+      <div class="circle c-right-small"><span>Photo placeholder</span></div>
+      <div class="circle c-left"><span>Photo placeholder</span></div>
+      <div class="circle c-gold"><span>Photo placeholder</span></div>
+
+      <!-- VIDEO BUTTON: will open the lab video once we have it -->
+      <div class="play-wrap">
+        <button class="play" aria-label="Play lab video (coming soon)">
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#8c1515"/></svg>
+        </button>
+        <div class="play-label">Watch who we are</div>
       </div>
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap">
-      <h2>Welcome</h2>
-      <p class="placeholder">Placeholder: short welcome paragraph about the lab. Content to be added.</p>
+  <!-- MISSION: sits right under the hero, on the right, like the inspiration site -->
+  <section class="mission-band">
+    <div class="wrap mission">
+      <div class="mission-text">
+        <p class="big">Placeholder: one or two sentences about what the Human Performance and Robotics Lab studies and why it matters.</p>
+        <div class="mission-more">
+          <p>Placeholder: a short paragraph with more detail about the lab's approach and goals.</p>
+          <p>Placeholder: a second short paragraph, for example who the lab works with or studies.</p>
+        </div>
+      </div>
     </div>
   </section>
 
+  <!-- PARTNERS: sponsor and collaborator logos -->
+  <section class="section partners">
+    <div class="wrap">
+      <h2>Partners</h2>
+      <div class="partner-logos">
+        <img src="images/opensim.png" alt="OpenSim">
+        <img src="images/Stanford.png" alt="Stanford University">
+        <img src="images/NSF.png" alt="National Science Foundation">
+        <img src="images/NIH.png" alt="National Institutes of Health">
+        <img src="images/DENSO.png" alt="DENSO">
+      </div>
+    </div>
+  </section>
+
+  <!-- Recent news (scrolling box, like the original) -->
   <section class="section soft">
     <div class="wrap">
       <h2>Recent news</h2>
-      <div class="grid">
-        <div class="card placeholder">News item placeholder (will come from the Google Sheet)</div>
-        <div class="card placeholder">News item placeholder</div>
-        <div class="card placeholder">News item placeholder</div>
+      <ul class="news-box" tabindex="0" aria-label="Recent news, scrollable">
+        <li>Dr. Demircan will be hosting a Human Performance Workshop at ICAR 2019 (<a href="ICAR.html">ICAR 2019</a>)</li>
+        <li>New Publication: "Understanding Human Perception for the Development of A Portable Vibrotactile Haptic Suit" submitted to Frontiers In Neurorobotics.</li>
+        <li>Dr. Demircan presented the latest results on "Smart Robotic Prostheses using Deep Learning and Musculoskeletal Modeling" at ISER'18.</li>
+        <li><a href="chinese_mentees.html">Chinese mentees successfully completed their six months stay and presented their final projects.</a></li>
+        <li>Kunj successfully submitted his Master's Thesis! Congratulations Kunj!</li>
+        <li>Dipti's research paper gets accepted at <a href="http://iser2018.org/">International Symposium on Experimental Robotics (ISER)</a> 2018! Congratulations Dipti!</li>
+        <li>Dr. Demircan, Joaquin, Elliot and John will be traveling to Tokyo, Japan for research and collaboration meetings</li>
+        <li>Dr. Demircan received the BUILD SMALL-EQUIPMENT Grant</li>
+        <li>Andre successfully submitted his Honor's Thesis! Congratulations Andre!</li>
+        <li>Dipti successfully defended her Master's Thesis! Congratulations Dipti!</li>
+        <li>Professor Demircan introduces a new graduate class for Fall 2017!: <a href="https://drive.google.com/file/d/0B9VCYibOwdsRZWNNQk4xUXZYckE/view?usp=sharing">MAE590: Experimental Robotics</a></li>
+        <li>Joaquin was featured in <a href="http://web.csulb.edu/sites/commencement-2017/meet-the-class/joaquin-martinez/">CSULB Commencement 2017</a></li>
+        <li>HPRL exhibited at the 2nd <a href="http://socal-robotics.org/">SoCal Robotics Symposium</a></li>
+        <li>Kunj received the ORSP Summer Student award! Congratulations Kunj!</li>
+        <li>HPRL exhibited at the 2nd <a href="http://tedxcsulb.com/">TEDx CSULB</a></li>
+        <li>Dr. Demircan received the NSF CRII award! (<a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=1657595&amp;HistoricalAwards=false">link</a> to the award information)</li>
+        <li>Dr. Demircan is the Guest Editor of the <a href="https://www.journals.elsevier.com/robotics-and-autonomous-systems/">Robotics and Autonomous Systems Journal</a>: Special Issue on Human Movement Understanding in Robotics (2018)</li>
+        <li>Dr. Demircan received the NSF MRI award! (<a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=1626655&amp;HistoricalAwards=false">link</a> to the award information)</li>
+        <li>Dr. Demircan received the NIH BUILD award!</li>
+        <li>HPRL organized a full-day workshop on "Human Performance and Robotics" at Humanoids 2016, in collaboration with Stanford University. Here is the workshop <a href="humanoids2016.html">link</a>.</li>
+        <li>HPRL organized IROS 2016 Human Movement Understanding and Robotics Workshop: <a href="http://typo.iwr.uni-heidelberg.de/groups/orb/conferences-workshops/iros2016-hmur/">Click here</a></li>
+        <li>HPRL was featured in Quest Magazine: <a href="http://web.csulb.edu/sites/quest/2016/personalized-medicine-2/">Click here</a></li>
+        <li>HPRL sets up five motion capture cameras</li>
+        <li>Emel, Mat, and Jaime visit Stanford University to work on Simulation of the JACO arm</li>
+        <li>Professor Demircan received the CSULB ORSP Grant</li>
+        <li>Professor Demircan received the prestigious CSULB Alumni Grant</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Group photo -->
+  <section class="section">
+    <div class="wrap">
+      <img class="group-photo" src="images/hprl_group1.jpg" alt="Members of the Human Performance and Robotics Laboratory">
+    </div>
+  </section>
+
+  <!-- Recent publications -->
+  <section class="section">
+    <div class="wrap">
+      <h2>Recent publications</h2>
+      <p class="note">Note: * Asterisk indicates corresponding author. <u>Underline</u> indicates graduate students advised. † Dagger indicates undergraduate students advised.</p>
+      <ol class="pub-list">
+        <li><strong>E. Demircan*</strong>, <u>E. Recinos</u>, <u>J. R. Abella</u>, H-L. Teng, W. Wu, and I-H Khoo.<br>Understanding Human Perception for the Development of A Portable Vibrotactile Haptic Suit<br><em>[Frontiers in Neurorobotics 2019]</em></li>
+        <li><strong>E. Demircan*</strong>, H-L. Teng, <u>E. Recinos</u>, <u>J. R. Abella</u>, I-H Khoo, and W. Wu.<br>Subject Perceived Haptic Feedback during Different Mode and Number of Motors<br><em>International Society of Biomechanics/American Society of Biomechanics [ISB/ASB 2019]</em></li>
+        <li><strong>E. Demircan*</strong>, <u>E. Recinos</u>, <u>J. R. Abella</u>, I-H Khoo, H-L. Teng, and W. Wu.<br>Perception Accuracy of Vibrotactile Feedback during Locomotion<br><em>IEEE UR 2019 [paper] &amp; SoCal Robotics Symposium 2019 [invited talk]</em></li>
+        <li><u>E. Recinos*</u>, M. Henry, and <strong>E. Demircan</strong><br>A Virtual Reality Environment with Haptic Feedback for Psychological Rehabilitation for Soccer Athletes<br><em>IEEE UR 2019 [paper] &amp; SoCal Robotics Symposium 2019 [poster]</em></li>
+        <li><u>J. R. Abella*</u> and <strong>E. Demircan</strong><br>A Multi-body Simulation Framework for Live Motion Tracking and Analysis within the Unity Environment<br><em>IEEE UR 2019 [paper] &amp; SoCal Robotics Symposium 2019 [poster]</em></li>
+        <li><u>D. Chaudhari</u>, <u>K. Bhagat</u>, and <strong>E. Demircan*</strong>.<br>Understanding and Transfer of Human Skills in Robotics using Deep Learning and Musculoskeletal Modeling<br><em>International Symposium on Experimental Robotics, ISER 2018</em></li>
+        <li><strong>E. Demircan*</strong>, Denny Oetomo, Vincent de Sapio, Jaeuheung Park, and Oussama Khatib (eds.).<br>Robotics and Autonomous Systems, Special Issue: Human Movement Understanding in Robotics (to appear in 2019)</li>
+        <li><strong>E. Demircan*</strong>, <u>Stephanie Yung</u>, †Mathew Choi, †Jon Baschshi, <u>Brian Nguyen</u>, <u>Javier Rodriguez</u>.<br>Operational Space Analysis of Human Muscular Effort in Robot Assisted Reaching Tasks.<br><em>Robotics and Autonomous Systems, Special Issue: Human Movement Understanding in Robotics</em> (in review)</li>
+        <li><strong>E. Demircan*</strong>.<br>Constraint Consistent, Task-Based Musculoskeletal Control Framework for Human Motion Synthesis.<br><em>Frontiers in Computational Neuroscience</em> (in review).</li>
+        <li><u>E. Lashgari*</u> and <strong>E. Demircan</strong>.<br>Electromyography Pattern Classification with Laplacian Eigenmaps in Human Running.<br><em>International Journal of Electrical, Computer, Energetic, Electronic and Communication Engineering</em>, 11(4), pp:383-388, 2017.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Teaching -->
+  <section class="section soft">
+    <div class="wrap">
+      <h2>Teaching</h2>
+      <ul class="teach-list">
+        <li><span>Spring 2019</span> BME490B: BME Capstone Project II</li>
+        <li><span>Spring 2019</span> MAE575: Robot Modeling and Control</li>
+        <li><span>Spring 2019</span> MAE577: Biomechanics of Human Movement</li>
+        <li><span>Fall 2018</span> BME490A: BME Capstone Project I</li>
+        <li><span>Spring, Fall 2018</span> BME311: Biomechanics II</li>
+        <li><span>Spring 2018</span> BME211: Biomechanics I</li>
+        <li><span>Fall 2017</span> MAE577: Biomechanics of Human Movement</li>
+        <li><span>Fall 2017</span> MAE590: Experimental Robotics</li>
+        <li><span>Spring 2017</span> MAE575: Robot Modeling and Control</li>
+        <li><span>Fall 2016</span> MAE371: Analytical Mechanics II: Dynamics</li>
+        <li><span>Spring 2016</span> MAE371: Analytical Mechanics II: Dynamics</li>
+        <li><span>Fall 2015</span> <a href="matlab.pdf">MAE205: Computational Methods in Mechanical Engineering</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact (left) + Research (right), like the original -->
+  <section class="section">
+    <div class="wrap contact-research">
+      <aside class="contact-box">
+        <h2>Contact</h2>
+        <p><strong>Prof. Emel Demircan</strong> [<a href="bio.html">bio</a>, <a href="cv2017.pdf">resume</a>]<br>
+          <a href="mailto:emel.demircan@csulb.edu">emel.demircan@csulb.edu</a></p>
+        <img src="images/HPRL_LOGO.png" alt="HPRL logo" width="250">
+        <p>The Human Performance and Robotics Laboratory (HPRL) is directed by Dr. Emel Demircan and is part of the Mechanical and Aerospace Engineering Department at California State University, Long Beach. The group is involved in research pertaining to many aspects of human biomechanics and robotics, including dynamics, control and simulation of musculoskeletal systems, rehabilitation robotics and assistive technologies, human-robot interaction, human motor control, human motion synthesis, virtual environments and dynamic simulation.</p>
+      </aside>
+      <div>
+        <h2>Research</h2>
+        <div class="research-grid">
+          <a href="research.html"><img src="images/cardioforstroke.png" alt=""><span>Integrating Cardiovascular Activity in Stroke Rehabilitation Therapy</span></a>
+          <a href="research.html"><img src="images/visbox.png" alt=""><span>Virtual Environment for Robotic Rehabilitation and Human Performance Improvement</span></a>
+          <a href="research.html"><img src="images/leap_motion.png" alt=""><span>Real-time Dynamic Interface for Human-Machine Interaction</span></a>
+          <a href="research.html"><img src="images/GCL.png" alt=""><span>Task-Level Control &amp; Simulation of Robotic Systems</span></a>
+          <a href="research.html"><img src="images/education.png" alt=""><span>Creation &amp; Dissemination of Educational Materials in Robotics &amp; Human Biomechanics</span></a>
+          <a href="research.html"><img src="images/operationalspace.png" alt=""><span>Operational Space Analysis of Human Motion</span></a>
+          <a href="research.html"><img src="images/neuralnetwork.png" alt=""><span>Neural Networks for Robotic Rehabilitation</span></a>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap">
-      <h2>Sponsors and partners</h2>
-      <p class="placeholder">Placeholder for sponsor logos (OpenSim, Stanford, NSF, NIH, DENSO from the old site).</p>
-    </div>
-  </section>
 </main>
 
 <div id="site-footer"></div>
