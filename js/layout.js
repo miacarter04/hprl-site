@@ -10,6 +10,7 @@
     ["Research", "research.html"],
     ["People", "people.html"],
     ["Publications", "publications.html"],
+    ["Outreach", "outreach.html"],
     ["Calendar", "calendar.html"]
   ];
 

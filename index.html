@@ -13,17 +13,17 @@
 <main id="main">
   <!-- HERO: headline, then the stage with photo circles, flowing lines and play button -->
   <section class="hero">
-    <h1>Placeholder headline about the lab's mission</h1>
+    <h1><span class="hl">Decoding the principles of human</span> <span class="hl">movement to advance rehabilitation, augmentation,</span> <span class="hl">and human performance for all.</span></h1>
 
     <div class="stage">
       <!-- Flowing lines (same 1200 x 820 grid as the stage, so they always line up) -->
-      <svg class="lines" viewBox="0 0 1200 820" aria-hidden="true">
-        <path d="M320 460 C 430 330, 480 250, 600 250 S 860 330, 1000 360" stroke="#8c1515"/>
-        <path d="M325 440 C 440 330, 490 285, 600 285 S 880 310, 1000 300" stroke="#b6b1a9"/>
-        <path d="M315 480 C 430 360, 490 268, 600 268 S 860 300, 990 330" stroke="#2e2d29"/>
-        <path d="M330 330 C 440 400, 490 510, 600 510 S 880 420, 980 200" stroke="#8c1515"/>
-        <path d="M330 380 C 440 450, 490 480, 600 480 S 900 420, 990 260" stroke="#53565a"/>
-        <path d="M0 700 C 120 640, 220 560, 300 500" stroke="#53565a"/>
+      <svg class="lines lines-d" viewBox="0 0 1474 612" preserveAspectRatio="none" aria-hidden="true">
+        <!-- Thin weaving lines that rise from lower left to upper right (drawn for this site) -->
+        <path d="M20 570 C 80 600, 150 610, 220 520 S 330 290, 410 285 S 560 360, 640 450 S 790 500, 850 420 C 915 330, 1030 170, 1140 97" stroke="#8c1515"/>
+        <path d="M20 425 C 150 360, 320 350, 480 400 S 700 470, 760 462 S 830 450, 870 400 C 920 330, 980 260, 1060 205 S 1180 160, 1250 150" stroke="#53565a"/>
+        <path d="M20 438 C 100 430, 170 460, 260 480 S 420 470, 500 420 S 620 290, 740 293 S 880 320, 960 315 S 1250 250, 1340 140 S 1420 60, 1464 50" stroke="#b6b1a9"/>
+        <path d="M20 480 C 120 560, 330 550, 450 500 S 560 400, 600 330 S 690 250, 740 250 S 900 300, 1080 370 S 1250 330, 1290 200 S 1360 20, 1430 18" stroke="#c74a4a"/>
+        <path d="M20 520 C 140 600, 360 590, 470 530 S 590 420, 640 360 S 720 300, 800 305 S 980 330, 1100 300 S 1300 200, 1464 130" stroke="#2e2d29"/>
       </svg>
 
       <!-- Phone-only lines (used by the phone layout in style.css) -->
@@ -73,10 +73,9 @@
   <section class="mission-band">
     <div class="wrap mission">
       <div class="mission-text">
-        <p class="big">Placeholder: one or two sentences about what the Human Performance and Robotics Lab studies and why it matters.</p>
+        <p class="big">Much of what we know about movement engineering comes from studying isolated systems or static models. Our cross-disciplinary research takes an integrated approach: we unite motor control, multi-body dynamics, musculoskeletal modeling, optimization, and deep learning to understand how the body produces natural movement in real-world environments.</p>
         <div class="mission-more">
-          <p>Placeholder: a short paragraph with more detail about the lab's approach and goals.</p>
-          <p>Placeholder: a second short paragraph, for example who the lab works with or studies.</p>
+          <p>By bridging physics-based biomechanics with intelligent control and AI, our work is pioneering new possibilities across rehabilitation and assistive robotics, cyber-physical systems, human augmentation, and sports biomechanics.</p>
         </div>
       </div>
     </div>
@@ -142,19 +141,15 @@
   <section class="section">
     <div class="wrap">
       <h2>Recent publications</h2>
-      <p class="note">Note: * Asterisk indicates corresponding author. <u>Underline</u> indicates graduate students advised. † Dagger indicates undergraduate students advised.</p>
-      <ol class="pub-list">
-        <li><strong>E. Demircan*</strong>, <u>E. Recinos</u>, <u>J. R. Abella</u>, H-L. Teng, W. Wu, and I-H Khoo.<br>Understanding Human Perception for the Development of A Portable Vibrotactile Haptic Suit<br><em>[Frontiers in Neurorobotics 2019]</em></li>
-        <li><strong>E. Demircan*</strong>, H-L. Teng, <u>E. Recinos</u>, <u>J. R. Abella</u>, I-H Khoo, and W. Wu.<br>Subject Perceived Haptic Feedback during Different Mode and Number of Motors<br><em>International Society of Biomechanics/American Society of Biomechanics [ISB/ASB 2019]</em></li>
-        <li><strong>E. Demircan*</strong>, <u>E. Recinos</u>, <u>J. R. Abella</u>, I-H Khoo, H-L. Teng, and W. Wu.<br>Perception Accuracy of Vibrotactile Feedback during Locomotion<br><em>IEEE UR 2019 [paper] &amp; SoCal Robotics Symposium 2019 [invited talk]</em></li>
-        <li><u>E. Recinos*</u>, M. Henry, and <strong>E. Demircan</strong><br>A Virtual Reality Environment with Haptic Feedback for Psychological Rehabilitation for Soccer Athletes<br><em>IEEE UR 2019 [paper] &amp; SoCal Robotics Symposium 2019 [poster]</em></li>
-        <li><u>J. R. Abella*</u> and <strong>E. Demircan</strong><br>A Multi-body Simulation Framework for Live Motion Tracking and Analysis within the Unity Environment<br><em>IEEE UR 2019 [paper] &amp; SoCal Robotics Symposium 2019 [poster]</em></li>
-        <li><u>D. Chaudhari</u>, <u>K. Bhagat</u>, and <strong>E. Demircan*</strong>.<br>Understanding and Transfer of Human Skills in Robotics using Deep Learning and Musculoskeletal Modeling<br><em>International Symposium on Experimental Robotics, ISER 2018</em></li>
-        <li><strong>E. Demircan*</strong>, Denny Oetomo, Vincent de Sapio, Jaeuheung Park, and Oussama Khatib (eds.).<br>Robotics and Autonomous Systems, Special Issue: Human Movement Understanding in Robotics (to appear in 2019)</li>
-        <li><strong>E. Demircan*</strong>, <u>Stephanie Yung</u>, †Mathew Choi, †Jon Baschshi, <u>Brian Nguyen</u>, <u>Javier Rodriguez</u>.<br>Operational Space Analysis of Human Muscular Effort in Robot Assisted Reaching Tasks.<br><em>Robotics and Autonomous Systems, Special Issue: Human Movement Understanding in Robotics</em> (in review)</li>
-        <li><strong>E. Demircan*</strong>.<br>Constraint Consistent, Task-Based Musculoskeletal Control Framework for Human Motion Synthesis.<br><em>Frontiers in Computational Neuroscience</em> (in review).</li>
-        <li><u>E. Lashgari*</u> and <strong>E. Demircan</strong>.<br>Electromyography Pattern Classification with Laplacian Eigenmaps in Human Running.<br><em>International Journal of Electrical, Computer, Energetic, Electronic and Communication Engineering</em>, 11(4), pp:383-388, 2017.</li>
+      <p class="note">Note: * Asterisk indicates corresponding author. <u>Underline</u> indicates graduate students advised. &dagger; Dagger indicates undergraduate students advised.</p>
+      <ol class="pub-list" reversed start="33">
+          <li>William Chong, Gellert Li, Fabrizio Billi, Oussama Khatib, and <strong>E. Demircan*</strong>. Antalgic Gait Synthesis: Balancing Posture and Muscle Dynamics for Pain-Free Motion via Musculoskeletal Models and Operational Space Control Training. <em>International Symposium on Robotics Research (ISRR)</em>, Malacca, 2026.</li>
+          <li><strong>E. Demircan*</strong>, Christina Yi&dagger;, <u>Elsa Harris</u>, I-Hung Khoo. Energy-Efficient Smart Gait System for Human Activity Recognition. <em>International Journal of Robotics Research (IJRR)</em>, 2025. <a href="https://doi.org/10.1177/02783649251383947">DOI: 10.1177/02783649251383947</a></li>
+          <li><strong>E. Demircan*</strong>, H-L. Teng, and W. Wu. Robotic Rehabilitation with Intelligent and Interactive Feedback Interfaces. <em>The 19th International Symposium on Experimental Robotics (ISER)</em>, Santa Fe, 2025.</li>
+          <li><strong>E. Demircan*</strong>, C. Yi, E. Harris, and I-H. Khoo. Comparative evaluation of triboelectric nanogenerator-based and inertial measurement unit-based systems for smart gait analysis in human activity recognition. <em>Journal of Micro and Biorobotics</em>, Volume 21, Number 4, 2024.</li>
+          <li><strong>E. Demircan*</strong> and <u>E. Recinos</u>. A Framework for Understanding Human Perception of Vibrotactile Feedback in Sports Performance and Rehabilitation. <em>International Symposium of Robotics Research</em>, 2024.</li>
       </ol>
+      <p><a class="btn" href="publications.html">See all publications</a></p>
     </div>
   </section>
 
@@ -162,20 +157,24 @@
   <section class="section soft">
     <div class="wrap">
       <h2>Teaching</h2>
-      <ul class="teach-list">
-        <li><span>Spring 2019</span> BME490B: BME Capstone Project II</li>
-        <li><span>Spring 2019</span> MAE575: Robot Modeling and Control</li>
-        <li><span>Spring 2019</span> MAE577: Biomechanics of Human Movement</li>
-        <li><span>Fall 2018</span> BME490A: BME Capstone Project I</li>
-        <li><span>Spring, Fall 2018</span> BME311: Biomechanics II</li>
-        <li><span>Spring 2018</span> BME211: Biomechanics I</li>
-        <li><span>Fall 2017</span> MAE577: Biomechanics of Human Movement</li>
-        <li><span>Fall 2017</span> MAE590: Experimental Robotics</li>
-        <li><span>Spring 2017</span> MAE575: Robot Modeling and Control</li>
-        <li><span>Fall 2016</span> MAE371: Analytical Mechanics II: Dynamics</li>
-        <li><span>Spring 2016</span> MAE371: Analytical Mechanics II: Dynamics</li>
-        <li><span>Fall 2015</span> <a href="matlab.pdf">MAE205: Computational Methods in Mechanical Engineering</a></li>
-      </ul>
+      <div class="teach-cols">
+        <div>
+          <h3>Graduate</h3>
+          <ul class="teach-courses">
+            <li><span class="new">New!</span> BME 507: Biomedical Engineering Applications in Sports Medicine</li>
+            <li>MAE 575: Robot Modeling and Control</li>
+            <li>MAE 577: Biomechanics of Human Movement</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Undergraduate</h3>
+          <ul class="teach-courses">
+            <li>BME 490A/B: Biomedical Engineering Senior Design</li>
+            <li>MAE 371: Analytical Mechanics II: Dynamics</li>
+            <li>MAE 491: Special Problems (Robotics): <a href="https://csulb-sa.terradotta.com/index.cfm?FuseAction=Programs.ViewProgramAngular&amp;id=11202">Summer Abroad Robotics Course (France, Summer 2027)</a> · <a href="files/summer-abroad-flyer.jpg">View flyer</a></li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -191,15 +190,17 @@
       </aside>
       <div>
         <h2>Research</h2>
-        <div class="research-grid">
-          <a href="research.html"><img src="images/cardioforstroke.png" alt=""><span>Integrating Cardiovascular Activity in Stroke Rehabilitation Therapy</span></a>
-          <a href="research.html"><img src="images/visbox.png" alt=""><span>Virtual Environment for Robotic Rehabilitation and Human Performance Improvement</span></a>
-          <a href="research.html"><img src="images/leap_motion.png" alt=""><span>Real-time Dynamic Interface for Human-Machine Interaction</span></a>
-          <a href="research.html"><img src="images/GCL.png" alt=""><span>Task-Level Control &amp; Simulation of Robotic Systems</span></a>
-          <a href="research.html"><img src="images/education.png" alt=""><span>Creation &amp; Dissemination of Educational Materials in Robotics &amp; Human Biomechanics</span></a>
-          <a href="research.html"><img src="images/operationalspace.png" alt=""><span>Operational Space Analysis of Human Motion</span></a>
-          <a href="research.html"><img src="images/neuralnetwork.png" alt=""><span>Neural Networks for Robotic Rehabilitation</span></a>
+        <div class="research-list">
+          <a href="research.html#wearables">Smart Wearable Systems &amp; Biomechanical Motion Datasets</a>
+          <a href="research.html#haptics">Augmented Feedback &amp; Wearable Haptics for Rehabilitation and Physical Therapy</a>
+          <a href="research.html#sports">Sports Biomechanics &amp; Athletic Performance Enhancement</a>
+          <a href="research.html#injury-rl">Physics-Informed Reinforcement Learning for Human Injury Biomechanics</a>
+          <a href="research.html#exoskeletons">Adaptive Biomechanical Hardware &amp; Assistive Exoskeletons</a>
+          <a href="research.html#antalgic-gait">Antalgic Gait Synthesis &amp; Pain-Free Motion Modeling</a>
+          <a href="research.html#smart-gait">Self-Powered Smart Gait Systems &amp; Energy-Efficient Activity Recognition</a>
+          <a href="research.html#outreach-education">Outreach &amp; Engineering Education in Robotics and Human Biomechanics</a>
         </div>
+        <p><a class="btn" href="research.html">Explore our research</a></p>
       </div>
     </div>
   </section>
