@@ -5,6 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Human Performance and Robotics Lab | CSULB</title>
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@200;300;400;600;700&display=swap" rel="stylesheet">
+<meta name="description" content="The Human Performance and Robotics Laboratory at California State University, Long Beach studies human movement to advance robotics, rehabilitation, and human performance.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<!-- Link preview (texts, LinkedIn, Slack). Update the two URLs when the site moves to its final address. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Human Performance and Robotics Laboratory">
+<meta property="og:title" content="Human Performance and Robotics Lab | CSULB">
+<meta property="og:description" content="The Human Performance and Robotics Laboratory at California State University, Long Beach studies human movement to advance robotics, rehabilitation, and human performance.">
+<meta property="og:image" content="https://miacarter04.github.io/hprl-site/images/social-preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://miacarter04.github.io/hprl-site/">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -13,7 +27,7 @@
 <main id="main">
   <!-- HERO: headline, then the stage with photo circles, flowing lines and play button -->
   <section class="hero">
-    <h1><span class="hl">Decoding the principles of human</span> <span class="hl">movement to advance rehabilitation, augmentation,</span> <span class="hl">and human performance for all.</span></h1>
+    <h1><span class="hl">Understanding the principles of human</span> <span class="hl">movement to advance robotics, rehabilitation,</span> <span class="hl">and human performance for all.</span></h1>
 
     <div class="stage">
       <!-- Flowing lines (same 1200 x 820 grid as the stage, so they always line up) -->
@@ -53,11 +67,11 @@
         </g>
       </svg>
 
-      <!-- PHOTO CIRCLES: placeholders. Add a photo with style="--photo:url('images/your-photo.jpg')" -->
-      <div class="circle c-right-big"><span>Photo placeholder</span></div>
-      <div class="circle c-right-small"><span>Photo placeholder</span></div>
-      <div class="circle c-left"><span>Photo placeholder</span></div>
-      <div class="circle c-gold"><span>Photo placeholder</span></div>
+      <!-- PHOTO CIRCLES. To change a photo, swap the file in background-image:url('...') -->
+      <div class="circle has-photo c-right-big" style="background-image:url('images/home/homepage_1.jpg');background-position:38% 45%" role="img" aria-label="HPRL students demonstrating motion tracking at a Stanford robotics event"></div>
+      <div class="circle has-photo c-right-small" style="background-image:url('images/home/homepage_2.jpg')" role="img" aria-label="Stanford football game handshake"></div>
+      <div class="circle has-photo c-left" style="background-image:url('images/home/homepage_4.jpg');background-position:0% 40%" role="img" aria-label="A runner on a treadmill wearing motion sensors while researchers watch a musculoskeletal model"></div>
+      <div class="circle has-photo c-gold" style="background-image:url('images/home/homepage_5.jpg')" role="img" aria-label="Two musculoskeletal skeleton models walking"></div>
 
       <!-- VIDEO BUTTON: will open the lab video once we have it -->
       <div class="play-wrap">
@@ -73,67 +87,66 @@
   <section class="mission-band">
     <div class="wrap mission">
       <div class="mission-text">
-        <p class="big">Much of what we know about movement engineering comes from studying isolated systems or static models. Our cross-disciplinary research takes an integrated approach: we unite motor control, multi-body dynamics, musculoskeletal modeling, optimization, and deep learning to understand how the body produces natural movement in real-world environments.</p>
+        <p class="big">Much of what we know about movement engineering comes from studying isolated systems or static models. Our cross-disciplinary research takes an integrated approach: we unite multi-body dynamics and control, musculoskeletal modeling, optimization, and learning to understand how the body produces natural movement in real-world environments.</p>
         <div class="mission-more">
-          <p>By bridging physics-based biomechanics with intelligent control and AI, our work is pioneering new possibilities across rehabilitation and assistive robotics, cyber-physical systems, human augmentation, and sports biomechanics.</p>
+          <p>By bridging physics-based biomechanics with intelligent control and data-driven learning, our work advances the next generation of medical and humanoid robotics, musculoskeletal digital twins, smart wearable systems, and sports biomechanics.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- PARTNERS: sponsor and collaborator logos -->
-  <section class="section partners">
+  <!-- RESEARCH: links to each research area -->
+  <section class="section research-home">
     <div class="wrap">
-      <h2>Partners</h2>
-      <div class="partner-logos">
-        <img src="images/opensim.png" alt="OpenSim">
-        <img src="images/Stanford.png" alt="Stanford University">
-        <img src="images/NSF.png" alt="National Science Foundation">
-        <img src="images/NIH.png" alt="National Institutes of Health">
-        <img src="images/DENSO.png" alt="DENSO">
+      <h2>Research</h2>
+      <div class="research-list">
+        <a href="research.html#wearables">Smart Wearable Systems &amp; Biomechanical Motion Datasets</a>
+        <a href="research.html#haptics">Augmented Feedback &amp; Wearable Haptics for Rehabilitation and Physical Therapy</a>
+        <a href="research.html#sports">Sports Biomechanics &amp; Athletic Performance Enhancement</a>
+        <a href="research.html#injury-rl">Physics-Informed Reinforcement Learning for Human Injury Biomechanics</a>
+        <a href="research.html#exoskeletons">Adaptive Biomechanical Hardware &amp; Assistive Exoskeletons</a>
+        <a href="research.html#antalgic-gait">Antalgic Gait Synthesis &amp; Pain-Free Motion Modeling</a>
+        <a href="research.html#smart-gait">Self-Powered Smart Gait Systems &amp; Energy-Efficient Activity Recognition</a>
+        <a href="research.html#outreach-education">Outreach &amp; Engineering Education in Robotics and Human Biomechanics</a>
       </div>
+      <p><a class="btn" href="research.html">Explore our research</a></p>
     </div>
   </section>
 
-  <!-- Recent news (scrolling box, like the original) -->
+  <!-- EVENTS: 1x3 grid. Click a photo to open the gallery (js/lightbox.js) -->
   <section class="section soft">
     <div class="wrap">
-      <h2>Recent news</h2>
-      <ul class="news-box" tabindex="0" aria-label="Recent news, scrollable">
-        <li>Dr. Demircan will be hosting a Human Performance Workshop at ICAR 2019 (<a href="ICAR.html">ICAR 2019</a>)</li>
-        <li>New Publication: "Understanding Human Perception for the Development of A Portable Vibrotactile Haptic Suit" submitted to Frontiers In Neurorobotics.</li>
-        <li>Dr. Demircan presented the latest results on "Smart Robotic Prostheses using Deep Learning and Musculoskeletal Modeling" at ISER'18.</li>
-        <li><a href="chinese_mentees.html">Chinese mentees successfully completed their six months stay and presented their final projects.</a></li>
-        <li>Kunj successfully submitted his Master's Thesis! Congratulations Kunj!</li>
-        <li>Dipti's research paper gets accepted at <a href="http://iser2018.org/">International Symposium on Experimental Robotics (ISER)</a> 2018! Congratulations Dipti!</li>
-        <li>Dr. Demircan, Joaquin, Elliot and John will be traveling to Tokyo, Japan for research and collaboration meetings</li>
-        <li>Dr. Demircan received the BUILD SMALL-EQUIPMENT Grant</li>
-        <li>Andre successfully submitted his Honor's Thesis! Congratulations Andre!</li>
-        <li>Dipti successfully defended her Master's Thesis! Congratulations Dipti!</li>
-        <li>Professor Demircan introduces a new graduate class for Fall 2017!: <a href="https://drive.google.com/file/d/0B9VCYibOwdsRZWNNQk4xUXZYckE/view?usp=sharing">MAE590: Experimental Robotics</a></li>
-        <li>Joaquin was featured in <a href="http://web.csulb.edu/sites/commencement-2017/meet-the-class/joaquin-martinez/">CSULB Commencement 2017</a></li>
-        <li>HPRL exhibited at the 2nd <a href="http://socal-robotics.org/">SoCal Robotics Symposium</a></li>
-        <li>Kunj received the ORSP Summer Student award! Congratulations Kunj!</li>
-        <li>HPRL exhibited at the 2nd <a href="http://tedxcsulb.com/">TEDx CSULB</a></li>
-        <li>Dr. Demircan received the NSF CRII award! (<a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=1657595&amp;HistoricalAwards=false">link</a> to the award information)</li>
-        <li>Dr. Demircan is the Guest Editor of the <a href="https://www.journals.elsevier.com/robotics-and-autonomous-systems/">Robotics and Autonomous Systems Journal</a>: Special Issue on Human Movement Understanding in Robotics (2018)</li>
-        <li>Dr. Demircan received the NSF MRI award! (<a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=1626655&amp;HistoricalAwards=false">link</a> to the award information)</li>
-        <li>Dr. Demircan received the NIH BUILD award!</li>
-        <li>HPRL organized a full-day workshop on "Human Performance and Robotics" at Humanoids 2016, in collaboration with Stanford University. Here is the workshop <a href="humanoids2016.html">link</a>.</li>
-        <li>HPRL organized IROS 2016 Human Movement Understanding and Robotics Workshop: <a href="http://typo.iwr.uni-heidelberg.de/groups/orb/conferences-workshops/iros2016-hmur/">Click here</a></li>
-        <li>HPRL was featured in Quest Magazine: <a href="http://web.csulb.edu/sites/quest/2016/personalized-medicine-2/">Click here</a></li>
-        <li>HPRL sets up five motion capture cameras</li>
-        <li>Emel, Mat, and Jaime visit Stanford University to work on Simulation of the JACO arm</li>
-        <li>Professor Demircan received the CSULB ORSP Grant</li>
-        <li>Professor Demircan received the prestigious CSULB Alumni Grant</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- Group photo -->
-  <section class="section">
-    <div class="wrap">
-      <img class="group-photo" src="images/hprl_group1.jpg" alt="Members of the Human Performance and Robotics Laboratory">
+      <h2>Events</h2>
+      <div class="events-grid">
+      <article class="event-card">
+        <button class="event-media contain" type="button" data-gallery="images/events/arso.jpg" data-title="IEEE ARSO 2027" aria-label="Open IEEE ARSO 2027 photos (1)">
+          <img src="images/events/arso.jpg" alt="IEEE ARSO 2027 conference banner with the Golden Gate Bridge" loading="lazy"><span class="event-hover" aria-hidden="true">View larger</span>
+        </button>
+        <div class="event-body">
+          <h3>IEEE ARSO’27 Mountain View &amp; Stanford</h3>
+          <p>Prof. Demircan is the Program Chair of <a href="https://2027.ieee-arso.org/">IEEE ARSO 2027</a>, the 23rd IEEE International Conference on Advanced Robotics and its Social Impact, taking place March 13–15, 2027, Mountain View and Stanford, California.</p>
+        </div>
+      </article>
+      <article class="event-card">
+        <button class="event-media" type="button" data-gallery="images/events/expo_1.jpg|images/events/expo_2.jpg|images/events/expo_3.jpg" data-title="Senior Design Expo" aria-label="Open Senior Design Expo photos (3)">
+          <img src="images/events/expo_1.jpg" alt="Dr. Demircan with colleagues at the Senior Design Expo" loading="lazy"><span class="event-count">3 photos</span><span class="event-hover" aria-hidden="true">View photos</span>
+        </button>
+        <div class="event-body">
+          <h3>Hung Family College of Engineering Senior Design Expo</h3>
+          <p>Dr. Demircan is the Corporate Affiliates Chair and Faculty Coordinator of the annual <a href="https://www.csulb.edu/hung-family-college-of-engineering/csulb-senior-design-project-expo">Senior Design Expo</a> which showcases 120+ projects presented by over 450 students. The annual expo is attended by over 115 industry guests and corporate affiliates.</p>
+        </div>
+      </article>
+      <article class="event-card">
+        <button class="event-media" type="button" data-gallery="files/summer-abroad-flyer.jpg|images/events/summer_01.jpg|images/events/summer_02.jpg|images/events/summer_03.jpg|images/events/summer_04.jpg|images/events/summer_05.jpg|images/events/summer_06.jpg|images/events/summer_07.jpg|images/events/summer_08.jpg|images/events/summer_09.jpg|images/events/summer_10.jpg|images/events/summer_11.jpg|images/events/summer_12.jpg|images/events/summer_13.jpg" data-title="Summer Abroad Robotics Course" aria-label="Open Summer Abroad Robotics Course photos (14)">
+          <img src="files/summer-abroad-flyer.jpg" alt="Summer Abroad Robotics Course flyer" loading="lazy"><span class="event-count">14 photos</span><span class="event-hover" aria-hidden="true">View photos</span>
+        </button>
+        <div class="event-body">
+          <h3>Summer Abroad Robotics Course (France, Summer 2027)</h3>
+          <p class="event-sub">MAE 491: Special Problems (Robotics)</p>
+          <p>Dr. Demircan offers a summer abroad course in robotics open to all engineering students for credit (1–3 units) or non-credit.</p>
+        </div>
+      </article>
+      </div>
     </div>
   </section>
 
@@ -142,13 +155,14 @@
     <div class="wrap">
       <h2>Recent publications</h2>
       <p class="note">Note: * Asterisk indicates corresponding author. <u>Underline</u> indicates graduate students advised. &dagger; Dagger indicates undergraduate students advised.</p>
-      <ol class="pub-list" reversed start="33">
-          <li>William Chong, Gellert Li, Fabrizio Billi, Oussama Khatib, and <strong>E. Demircan*</strong>. Antalgic Gait Synthesis: Balancing Posture and Muscle Dynamics for Pain-Free Motion via Musculoskeletal Models and Operational Space Control Training. <em>International Symposium on Robotics Research (ISRR)</em>, Malacca, 2026.</li>
-          <li><strong>E. Demircan*</strong>, Christina Yi&dagger;, <u>Elsa Harris</u>, I-Hung Khoo. Energy-Efficient Smart Gait System for Human Activity Recognition. <em>International Journal of Robotics Research (IJRR)</em>, 2025. <a href="https://doi.org/10.1177/02783649251383947">DOI: 10.1177/02783649251383947</a></li>
+      <ul class="pub-list">
+          <li>W. Chong, <u>G. Li</u>, F. Billi, O. Khatib, and <strong>E. Demircan*</strong>. Antalgic Gait Synthesis: Balancing Posture and Muscle Dynamics for Pain-Free Motion via Musculoskeletal Models and Operational Space Control Training. <em>International Symposium on Robotics Research (ISRR)</em>, Malacca, 2026.</li>
+          <li>I-H. Khoo, A.S. Hovis, Y. Cifuentes-Goodbody, <strong>E. Demircan*</strong>. Development and Pilot Evaluation of a VR Oscilloscope Learning Module. <em>ASEE Zone 4 Conference</em>, 2026.</li>
+          <li><strong>E. Demircan*</strong>, C. Yi&dagger;, <u>E. Harris</u>, I-H. Khoo. Energy-Efficient Smart Gait System for Human Activity Recognition. <em>International Journal of Robotics Research (IJRR)</em>, 2025. <a href="https://doi.org/10.1177/02783649251383947">DOI: 10.1177/02783649251383947</a></li>
           <li><strong>E. Demircan*</strong>, H-L. Teng, and W. Wu. Robotic Rehabilitation with Intelligent and Interactive Feedback Interfaces. <em>The 19th International Symposium on Experimental Robotics (ISER)</em>, Santa Fe, 2025.</li>
-          <li><strong>E. Demircan*</strong>, C. Yi, E. Harris, and I-H. Khoo. Comparative evaluation of triboelectric nanogenerator-based and inertial measurement unit-based systems for smart gait analysis in human activity recognition. <em>Journal of Micro and Biorobotics</em>, Volume 21, Number 4, 2024.</li>
-          <li><strong>E. Demircan*</strong> and <u>E. Recinos</u>. A Framework for Understanding Human Perception of Vibrotactile Feedback in Sports Performance and Rehabilitation. <em>International Symposium of Robotics Research</em>, 2024.</li>
-      </ol>
+          <li><strong>E. Demircan*</strong>, C. Yi&dagger;, <u>E. Harris</u>, and I-H. Khoo. Comparative evaluation of triboelectric nanogenerator-based and inertial measurement unit-based systems for smart gait analysis in human activity recognition. <em>Journal of Micro and Biorobotics</em>, Volume 21, Number 4, 2024.</li>
+          <li><strong>E. Demircan*</strong> and <u>E. Recinos</u>. A Framework for Understanding Human Perception of Vibrotactile Feedback in Sports Performance and Rehabilitation. <em>International Symposium of Robotics Research (ISRR)</em>, 2024.</li>
+      </ul>
       <p><a class="btn" href="publications.html">See all publications</a></p>
     </div>
   </section>
@@ -178,30 +192,29 @@
     </div>
   </section>
 
-  <!-- Contact (left) + Research (right), like the original -->
+  <!-- PARTNERS: sponsor and collaborator logos -->
+  <section class="section partners">
+    <div class="wrap">
+      <h2>Partners</h2>
+      <div class="partner-logos">
+        <img src="images/opensim.png" alt="OpenSim">
+        <img src="images/Stanford.png" alt="Stanford University">
+        <img src="images/NSF.png" alt="National Science Foundation">
+        <img src="images/NIH.png" alt="National Institutes of Health">
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact (left) + Beach group photo (right) -->
   <section class="section">
-    <div class="wrap contact-research">
+    <div class="wrap contact-photo">
       <aside class="contact-box">
         <h2>Contact</h2>
-        <p><strong>Prof. Emel Demircan</strong> [<a href="bio.html">bio</a>, <a href="cv2017.pdf">resume</a>]<br>
+        <p><strong>Prof. Emel Demircan</strong> [<a href="about.html">bio</a>, <a href="files/Demircan-CV.pdf">cv</a>]<br>
           <a href="mailto:emel.demircan@csulb.edu">emel.demircan@csulb.edu</a></p>
-        <img src="images/HPRL_LOGO.png" alt="HPRL logo" width="250">
-        <p>The Human Performance and Robotics Laboratory (HPRL) is directed by Dr. Emel Demircan and is part of the Mechanical and Aerospace Engineering Department at California State University, Long Beach. The group is involved in research pertaining to many aspects of human biomechanics and robotics, including dynamics, control and simulation of musculoskeletal systems, rehabilitation robotics and assistive technologies, human-robot interaction, human motor control, human motion synthesis, virtual environments and dynamic simulation.</p>
+        <img src="images/hprl-logo-2027.png" alt="Human Performance and Robotics Laboratory logo" width="220">
       </aside>
-      <div>
-        <h2>Research</h2>
-        <div class="research-list">
-          <a href="research.html#wearables">Smart Wearable Systems &amp; Biomechanical Motion Datasets</a>
-          <a href="research.html#haptics">Augmented Feedback &amp; Wearable Haptics for Rehabilitation and Physical Therapy</a>
-          <a href="research.html#sports">Sports Biomechanics &amp; Athletic Performance Enhancement</a>
-          <a href="research.html#injury-rl">Physics-Informed Reinforcement Learning for Human Injury Biomechanics</a>
-          <a href="research.html#exoskeletons">Adaptive Biomechanical Hardware &amp; Assistive Exoskeletons</a>
-          <a href="research.html#antalgic-gait">Antalgic Gait Synthesis &amp; Pain-Free Motion Modeling</a>
-          <a href="research.html#smart-gait">Self-Powered Smart Gait Systems &amp; Energy-Efficient Activity Recognition</a>
-          <a href="research.html#outreach-education">Outreach &amp; Engineering Education in Robotics and Human Biomechanics</a>
-        </div>
-        <p><a class="btn" href="research.html">Explore our research</a></p>
-      </div>
+      <img class="group-photo" src="images/hprl_group1.jpg" alt="Members of the Human Performance and Robotics Laboratory">
     </div>
   </section>
 
@@ -209,5 +222,6 @@
 
 <div id="site-footer"></div>
 <script src="js/layout.js"></script>
+<script src="js/lightbox.js"></script>
 </body>
 </html>

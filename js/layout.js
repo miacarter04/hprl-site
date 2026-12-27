@@ -25,7 +25,7 @@
     '<a class="skip" href="#main">Skip to content</a>' +
     '<header class="site-header"><div class="wrap">' +
       '<a class="brand" href="index.html">' +
-        '<img src="images/HPRL_LOGO.png" alt="" width="56" height="58">' +
+        '<img src="images/hprl-logo-2027.png" alt="" width="58" height="59">' +
         "<span>Human Performance &amp; Robotics Lab" +
         "<small>California State University, Long Beach</small></span></a>" +
       '<button class="menu-btn" aria-expanded="false" aria-controls="site-nav">Menu</button>' +

@@ -1,0 +1,5 @@
+# Original full-size media files waiting to be compressed (not part of the website)
+_incoming/
+
+# Mac system files
+.DS_Store
