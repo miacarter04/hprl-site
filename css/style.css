@@ -128,7 +128,8 @@ img{max-width:100%;display:block}
 .site-footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
 .site-footer h3{color:#fff;font-size:16px}
 .site-footer a{color:#fff}
-.site-footer .fine{border-top:1px solid rgba(255,255,255,.15);margin-top:28px;padding-top:16px;font-size:13px;opacity:.8}
+.site-footer .fine{border-top:1px solid rgba(255,255,255,.15);margin-top:28px;padding-top:16px;font-size:13px;opacity:.8;max-width:none}
+.site-footer .fine .nowrap{white-space:nowrap}
 
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 

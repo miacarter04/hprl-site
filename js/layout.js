@@ -3,6 +3,9 @@
    Edit the menu or footer HERE and it changes on every page.
    ========================================================= */
 (function () {
+  // Shown at the bottom of every page. Change this whenever you publish updates.
+  var LAST_UPDATED = "December 2026";
+
   // The menu: [label, file]. Add, remove or reorder pages here.
   var PAGES = [
     ["Home", "index.html"],
@@ -43,7 +46,7 @@
           PAGES.map(function (p) { return '<a href="' + p[1] + '">' + p[0] + "</a>"; }).join(" · ") +
         "</p></div>" +
       "</div>" +
-      '<p class="fine">© ' + new Date().getFullYear() + " Human Performance and Robotics Laboratory, CSULB</p>" +
+      '<p class="fine">© ' + new Date().getFullYear() + " Human Performance and Robotics Laboratory, CSULB · <span class=\"nowrap\">Last updated " + LAST_UPDATED + "</span></p>" +
     "</div></footer>";
 
   document.getElementById("site-header").outerHTML = header;
