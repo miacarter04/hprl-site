@@ -25,7 +25,7 @@
 <div id="site-header"></div>
 
 <main id="main">
-  <!-- HERO: headline, then the stage with photo circles, flowing lines and play button -->
+  <!-- HERO: headline, then the stage with photo circles and flowing lines -->
   <section class="hero">
     <h1><span class="hl">Understanding the principles of human</span> <span class="hl">movement to advance robotics, rehabilitation,</span> <span class="hl">and human performance for all.</span></h1>
 
@@ -68,18 +68,11 @@
       </svg>
 
       <!-- PHOTO CIRCLES. To change a photo, swap the file in background-image:url('...') -->
-      <div class="circle has-photo c-right-big" style="background-image:url('images/home/homepage_1.jpg');background-position:38% 45%" role="img" aria-label="HPRL students demonstrating motion tracking at a Stanford robotics event"></div>
+      <div class="circle has-photo c-right-big" role="img" aria-label="Musculoskeletal simulation of a throwing motion, shown as overlapping poses"></div>
       <div class="circle has-photo c-right-small" style="background-image:url('images/home/homepage_2.jpg')" role="img" aria-label="Stanford football game handshake"></div>
-      <div class="circle has-photo c-left" style="background-image:url('images/home/homepage_4.jpg');background-position:0% 40%" role="img" aria-label="A runner on a treadmill wearing motion sensors while researchers watch a musculoskeletal model"></div>
+      <div class="circle has-photo c-left" role="img" aria-label="A runner on a treadmill wearing motion sensors while a researcher watches her musculoskeletal model on screen"></div>
       <div class="circle has-photo c-gold" style="background-image:url('images/home/homepage_5.jpg')" role="img" aria-label="Two musculoskeletal skeleton models walking"></div>
 
-      <!-- VIDEO BUTTON: will open the lab video once we have it -->
-      <div class="play-wrap">
-        <button class="play" aria-label="Play lab video (coming soon)">
-          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#8c1515"/></svg>
-        </button>
-        <div class="play-label">Watch who we are</div>
-      </div>
     </div>
   </section>
 
@@ -95,28 +88,75 @@
     </div>
   </section>
 
-  <!-- RESEARCH: links to each research area -->
+  <!-- RESEARCH: 4 rows x 2 columns of circles with the title over the photo; each card links to its section on the Research page -->
   <section class="section research-home">
     <div class="wrap">
       <h2>Research</h2>
-      <div class="research-list">
-        <a href="research.html#wearables">Smart Wearable Systems &amp; Biomechanical Motion Datasets</a>
-        <a href="research.html#haptics">Augmented Feedback &amp; Wearable Haptics for Rehabilitation and Physical Therapy</a>
-        <a href="research.html#sports">Sports Biomechanics &amp; Athletic Performance Enhancement</a>
-        <a href="research.html#injury-rl">Physics-Informed Reinforcement Learning for Human Injury Biomechanics</a>
-        <a href="research.html#exoskeletons">Adaptive Biomechanical Hardware &amp; Assistive Exoskeletons</a>
-        <a href="research.html#antalgic-gait">Antalgic Gait Synthesis &amp; Pain-Free Motion Modeling</a>
-        <a href="research.html#smart-gait">Self-Powered Smart Gait Systems &amp; Energy-Efficient Activity Recognition</a>
-        <a href="research.html#outreach-education">Outreach &amp; Engineering Education in Robotics and Human Biomechanics</a>
+      <div class="r-grid">
+        <a class="r-card" href="research.html#wearables">
+          <span class="r-circle"><img src="images/research-grid/wearables.jpg" alt="Illustration of a runner wearing a smart sensing system" loading="lazy"></span>
+          <span class="r-card-text">
+            <h3>Smart Wearable Systems &amp; Biomechanical Motion Datasets</h3>
+            <span class="r-more"><span aria-hidden="true">&#10230;</span> Learn more</span>
+          </span>
+        </a>
+        <a class="r-card" href="research.html#haptics">
+          <span class="r-circle"><img src="images/research-grid/haptics.jpg" alt="Students demonstrating a wearable haptic feedback suit" loading="lazy"></span>
+          <span class="r-card-text">
+            <h3>Augmented Feedback &amp; Wearable Haptics for Rehabilitation and Physical Therapy</h3>
+            <span class="r-more"><span aria-hidden="true">&#10230;</span> Learn more</span>
+          </span>
+        </a>
+        <a class="r-card" href="research.html#sports">
+          <span class="r-circle"><img src="images/research-grid/sports.jpg" alt="A person in a motion capture suit and VR headset" loading="lazy"></span>
+          <span class="r-card-text">
+            <h3>Sports Biomechanics &amp; Athletic Performance Enhancement</h3>
+            <span class="r-more"><span aria-hidden="true">&#10230;</span> Learn more</span>
+          </span>
+        </a>
+        <a class="r-card" href="research.html#injury-rl">
+          <span class="r-circle"><img src="images/research-grid/injury-rl.jpg" alt="A soccer player in a motion capture suit kicking a ball" loading="lazy"></span>
+          <span class="r-card-text">
+            <h3>Physics-Informed Reinforcement Learning for Human Injury Biomechanics</h3>
+            <span class="r-more"><span aria-hidden="true">&#10230;</span> Learn more</span>
+          </span>
+        </a>
+        <a class="r-card" href="research.html#exoskeletons">
+          <span class="r-circle"><img src="images/research-grid/exoskeletons.jpg" alt="People walking with wearable assistive exoskeletons" loading="lazy"></span>
+          <span class="r-card-text">
+            <h3>Adaptive Biomechanical Hardware &amp; Assistive Exoskeletons</h3>
+            <span class="r-more"><span aria-hidden="true">&#10230;</span> Learn more</span>
+          </span>
+        </a>
+        <a class="r-card" href="research.html#antalgic-gait">
+          <span class="r-circle"><img src="images/research-grid/antalgic-gait.jpg" alt="Two skeleton models comparing normal and antalgic posture" loading="lazy"></span>
+          <span class="r-card-text">
+            <h3>Antalgic Gait Synthesis &amp; Pain-Free Motion Modeling</h3>
+            <span class="r-more"><span aria-hidden="true">&#10230;</span> Learn more</span>
+          </span>
+        </a>
+        <a class="r-card" href="research.html#smart-gait">
+          <span class="r-circle"><img src="images/research-grid/smart-gait.jpg" alt="A sequence of walking musculoskeletal models" loading="lazy"></span>
+          <span class="r-card-text">
+            <h3>Self-Powered Smart Gait Systems &amp; Energy-Efficient Activity Recognition</h3>
+            <span class="r-more"><span aria-hidden="true">&#10230;</span> Learn more</span>
+          </span>
+        </a>
+        <a class="r-card" href="research.html#outreach-education">
+          <span class="r-circle"><img src="images/research-grid/outreach-education.jpg" alt="Dr. Demircan demonstrating a robot to students" loading="lazy"></span>
+          <span class="r-card-text">
+            <h3>Outreach &amp; Engineering Education in Robotics and Human Biomechanics</h3>
+            <span class="r-more"><span aria-hidden="true">&#10230;</span> Learn more</span>
+          </span>
+        </a>
       </div>
-      <p><a class="btn" href="research.html">Explore our research</a></p>
     </div>
   </section>
 
   <!-- EVENTS: 1x3 grid. Click a photo to open the gallery (js/lightbox.js) -->
   <section class="section soft">
     <div class="wrap">
-      <h2>Events</h2>
+      <h2>Featured Events</h2>
       <div class="events-grid">
       <article class="event-card">
         <button class="event-media contain" type="button" data-gallery="images/events/arso.jpg" data-title="IEEE ARSO 2027" aria-label="Open IEEE ARSO 2027 photos (1)">
@@ -192,19 +232,6 @@
     </div>
   </section>
 
-  <!-- PARTNERS: sponsor and collaborator logos -->
-  <section class="section partners">
-    <div class="wrap">
-      <h2>Partners</h2>
-      <div class="partner-logos">
-        <img src="images/opensim.png" alt="OpenSim">
-        <img src="images/Stanford.png" alt="Stanford University">
-        <img src="images/NSF.png" alt="National Science Foundation">
-        <img src="images/NIH.png" alt="National Institutes of Health">
-      </div>
-    </div>
-  </section>
-
   <!-- Contact (left) + Beach group photo (right) -->
   <section class="section">
     <div class="wrap contact-photo">
@@ -223,5 +250,39 @@
 <div id="site-footer"></div>
 <script src="js/layout.js"></script>
 <script src="js/lightbox.js"></script>
+<script>
+/* Fit the treadmill photo into the part of the big left circle that is on screen. */
+(function(){
+  function fit(){
+    var e=document.querySelector('.hero .c-left.has-photo'); if(!e) return;
+    var r=e.getBoundingClientRect(), hidden=Math.max(0,-r.left), w=r.width-hidden;
+    /* Crop the photo to about 11.5% to 95.5% of its width (keeps all three people) and
+       zoom in until that part fills the visible width of the circle. */
+    var L=0.115, R=0.955, pw=w/(R-L);
+    e.style.setProperty('--pl',(hidden-L*pw)+'px');
+    e.style.setProperty('--pw',pw+'px');
+    e.style.setProperty('--ph',(pw*1307/2475)+'px');   /* photo is 2475 x 1307 */
+
+    /* Big right circle: fit the eight throwing poses to the part of the circle that is on screen. */
+    var g=document.querySelector('.hero .c-right-big.has-photo');
+    if(g){
+      var q=g.getBoundingClientRect(), vw=document.documentElement.clientWidth;
+      var vis=Math.min(q.right,vw)-q.left;                  /* visible width */
+      /* All eight poses of the throw from her original image (homepage_3_all.webp, 2000 x 543).
+         About the full width of the circle, centered side to side in the part of the circle
+         that is on screen, and centered top to bottom but nudged up 10% so only the first
+         skeleton's feet tuck behind the Stanford circle. */
+      var R=543/2000, tw=q.width*1.06, full=vis>=q.width-1;
+      if(!full && tw>vis*1.08) tw=vis*1.08;
+      var th=tw*R, left=full ? (q.width-tw)/2 : (vis-tw)/2, top=(q.height-th)/2-q.height*0.06;
+      g.style.setProperty('--rw',tw+'px');
+      g.style.setProperty('--rl',left+'px');
+      g.style.setProperty('--rt',top+'px');
+    }
+  }
+  fit(); addEventListener('resize',fit); addEventListener('load',fit);
+})();
+</script>
+
 </body>
 </html>

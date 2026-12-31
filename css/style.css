@@ -93,10 +93,6 @@ img{max-width:100%;display:block}
 .mission p.big{font:300 clamp(22px,2.4vw,32px)/1.45 "Source Sans 3","Source Sans Pro",sans-serif;color:#444;max-width:32ch}
 .mission-more{border-left:2px solid var(--accent);padding-left:clamp(20px,3vw,48px);margin-top:20px}
 .mission-more p{font-size:16px;line-height:1.8;color:var(--text)}
-/* Partners logos row */
-.partners{padding-top:clamp(24px,3vw,40px)}
-.partner-logos{display:flex;flex-wrap:wrap;gap:clamp(24px,4vw,56px);align-items:center}
-.partner-logos img{height:clamp(48px,5vw,72px);width:auto}
 .stage .lines-m{display:none}
 /* PHONE LAYOUT: rearranged like the inspiration site.
    Right circles move to the top, headline in the middle, play button below,
@@ -143,7 +139,7 @@ img{max-width:100%;display:block}
 .news-box li{padding:12px 0;border-bottom:1px solid var(--line);font-weight:600;color:var(--muted)}
 .news-box li:last-child{border-bottom:0}
 .group-photo{width:100%;border-radius:12px}
-.note{font-size:15px;color:var(--muted)}
+.note{font-size:15px;color:var(--muted);max-width:none} /* publications note spans one full line */
 .pub-list{padding-left:22px;margin:0}
 .pub-list li{margin-bottom:18px;color:var(--text)}
 .teach-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:8px 28px}
@@ -170,6 +166,7 @@ img{max-width:100%;display:block}
 .people-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:24px}
 .person{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 16px;text-align:center}
 .person .avatar,.person img{width:120px;height:120px;border-radius:50%;margin:0 auto 14px;object-fit:cover}
+.person img{display:block;border:1px solid var(--line)}
 .person .avatar{display:grid;place-items:center;background:var(--soft);color:var(--grey);font-size:34px;font-weight:300;border:1px solid var(--line)}
 .person h3{font-size:18px;margin-bottom:4px}
 .person .role{font-size:14px;font-weight:400;color:var(--muted);margin:0}
@@ -421,6 +418,89 @@ h2,.about-page h2{font-size:clamp(26px,2.6vw,32px)}
 /* Research section with no media yet: text only, full width */
 .r-area.r-solo{grid-template-columns:minmax(0,1fr)}
 .r-area.r-solo .r-text{max-width:820px}
+
+/* Circles with real photos: no colored overlay, so photos keep their original colors */
+.circle.has-photo::after{display:none}
+
+/* Big left circle: shows the WHOLE treadmill photo at every screen size.
+   Part of this circle can be off the left edge of the screen, so a small script in
+   index.html measures the visible part and sets --pl (offset), --pw (width) and --ph (height).
+   The photo sits on ::before, over a blurred copy that fills the space above and below. */
+/* Left circle fill: the photo's own wall and floor colors extended above and below it, lined up with the photo */
+.hero .c-left.has-photo{background:url('../images/home/homepage_4_fill.jpg') no-repeat;background-size:var(--pw,120%) auto;background-position:var(--pl,0px) center}
+.hero .c-left.has-photo::before{content:"";position:absolute;inset:0;
+  background:url('../images/home/homepage_4.jpg') no-repeat;
+  background-size:var(--pw,100%) auto;background-position:var(--pl,0px) center;
+  -webkit-mask-image:linear-gradient(to bottom,transparent calc(50% - var(--ph,53%)/2),#000 calc(50% - var(--ph,53%)/2 + 16px),#000 calc(50% + var(--ph,53%)/2 - 16px),transparent calc(50% + var(--ph,53%)/2));
+  mask-image:linear-gradient(to bottom,transparent calc(50% - var(--ph,53%)/2),#000 calc(50% - var(--ph,53%)/2 + 16px),#000 calc(50% + var(--ph,53%)/2 - 16px),transparent calc(50% + var(--ph,53%)/2))}
+
+/* Big right circle: motion trail of a throw (made from homepage_3) on a light gray fade.
+   The script in index.html sets --rw (width), --rl and --rt (position) to fit the screen. */
+.hero .c-right-big.has-photo{background:linear-gradient(#fcfcfd,#e2e2e5)}
+.hero .c-right-big.has-photo::before{content:"";position:absolute;inset:0;
+  background:url('../images/home/homepage_3_all.webp') no-repeat;
+  background-size:var(--rw,60%) auto;background-position:var(--rl,27%) var(--rt,9%)}
+
+/* HOMEPAGE RESEARCH GRID: 4 rows x 2 columns of large circles (styled after
+   humanperformance.stanford.edu). Each photo has a dark gradient rising from the bottom
+   with the white title over it; on hover it darkens and a red "Learn more" slides in. */
+.r-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 40px;margin-top:36px;justify-items:center}
+.r-card{position:relative;display:block;width:min(100%,420px);aspect-ratio:1;border-radius:50%;overflow:hidden;text-decoration:none;color:#fff;box-shadow:0 6px 22px rgba(0,0,0,.12);isolation:isolate}
+.r-circle{position:absolute;inset:0;display:block}
+.r-circle img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+.r-card::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(to bottom,rgba(0,0,0,0) 34%,rgba(0,0,0,.55) 64%,rgba(0,0,0,.9) 100%);transition:opacity .4s ease}
+.r-card::before{content:"";position:absolute;inset:0;z-index:1;background:rgba(0,0,0,.45);opacity:0;transition:opacity .4s ease}
+.r-card-text{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 19% 11%}
+.r-card h3{color:#fff;font-size:clamp(17px,1.6vw,22px);font-weight:700;line-height:1.25;margin:0;text-shadow:0 1px 8px rgba(0,0,0,.45)}
+.r-more{display:inline-flex;gap:8px;align-items:center;font-size:17px;font-weight:600;color:#ff5a5f;max-height:0;opacity:0;overflow:hidden;transition:max-height .4s ease,opacity .3s ease,margin .4s ease}
+.r-card:hover::before,.r-card:focus-visible::before{opacity:1}
+.r-card:hover img,.r-card:focus-visible img{transform:scale(1.06)}
+.r-card:hover .r-more,.r-card:focus-visible .r-more{max-height:32px;opacity:1;margin-top:12px}
+.r-card:focus-visible{outline:3px solid var(--accent);outline-offset:6px}
+/* touch screens have no hover: always show "Learn more" */
+@media(hover:none){.r-more{max-height:32px;opacity:1;margin-top:10px}}
+@media(max-width:700px){.r-grid{grid-template-columns:minmax(0,1fr);gap:30px}.r-card{width:min(100%,360px)}}
+
+/* About page: text on the left, photo on the right */
+.about-split{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px;align-items:center}
+.about-split-img{width:100%;height:auto;border-radius:12px;box-shadow:0 4px 18px rgba(0,0,0,.1)}
+/* Consulting section: photo stretches to the full height of the text beside it */
+.about-split.fill-img{align-items:stretch}
+.about-split.fill-img .about-split-img{height:85%;align-self:center;object-fit:cover;object-position:center}
+@media(max-width:860px){.about-split{grid-template-columns:minmax(0,1fr);gap:24px}}
+@media(max-width:860px){.about-split.fill-img .about-split-img{height:auto}}
+
+/* Research page: size the media to match the height of the text beside it */
+.r-media.stacked .video-pair{grid-template-columns:minmax(0,1fr);gap:14px;width:100%;max-width:255px;margin:0 auto}  /* Adaptive Hardware: videos top to bottom */
+.r-media.fit-text{width:100%;max-width:390px;margin:0 auto}  /* Haptics: smaller video and photo */
+/* Haptics: media lined up with the left edge of the page (same as the Smart Wearables text above), text gets the extra width */
+#haptics.r-flip{grid-template-columns:300px minmax(0,1fr)}
+#haptics .r-media.fit-text{max-width:300px;margin:0}
+#haptics .media-zoom.with-count img{aspect-ratio:16/10}
+#haptics .r-text p{max-width:none}
+#haptics .media-caption{white-space:nowrap}  /* keep "Stanford Robotics Center opening: see the demo page" on one line */
+@media(min-width:821px) and (max-width:1000px){#haptics .media-caption{white-space:normal}}
+@media(max-width:820px){#haptics.r-flip{grid-template-columns:minmax(0,1fr)}#haptics .r-media.fit-text{max-width:520px;margin:0 auto}}
+.r-media.fit-wearables{width:100%;max-width:280px;margin:0 auto}  /* Smart Wearables: diagram + video */
+.video-pair.full video{aspect-ratio:4/3}  /* Sports: whole video frame, nothing cropped */
+.r-media.stacked-sports .video-pair{max-width:240px}  /* Sports: stacked like Adaptive Hardware */
+.r-area.r-wide-media{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}  /* Smart Gait: wider video */
+@media(max-width:820px){.r-media.stacked .video-pair,.r-media.fit-text,.r-media.fit-wearables{max-width:520px}.r-area.r-wide-media{grid-template-columns:minmax(0,1fr)}}
+
+/* Outreach & Engineering Education: two rows, each with its own photo */
+.outreach-block .o-row{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:22px}
+.outreach-block .o-row.o-flip{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}
+.outreach-block .o-row.o-flip .o-text{order:2}
+.outreach-block .o-text h4{margin-top:0}
+.outreach-block .o-media{margin-top:6px}
+.outreach-block .media-zoom.with-count img{aspect-ratio:auto}
+.outreach-block .o-photo{display:block;width:100%;height:auto;border-radius:16px}
+@media(max-width:820px){.outreach-block .o-row,.outreach-block .o-row.o-flip{grid-template-columns:minmax(0,1fr)}.outreach-block .o-row.o-flip .o-text{order:0}}
+
+/* Contact page: prospective students note under the calendar */
+.prospective{margin-top:32px;padding:24px 28px;background:var(--soft);border-left:4px solid var(--accent);border-radius:12px}
+.prospective h2{font-size:clamp(20px,2vw,24px);margin:0 0 10px}
+.prospective p{margin:0;max-width:none}
 
 /* PHONE LAYOUT: rearranged like the inspiration site.
    Right circles move to the top, headline in the middle, play button below,

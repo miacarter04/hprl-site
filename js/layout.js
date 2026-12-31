@@ -11,7 +11,7 @@
     ["People", "people.html"],
     ["Publications", "publications.html"],
     ["Outreach", "outreach.html"],
-    ["Calendar", "calendar.html"]
+    ["Contact", "calendar.html"]
   ];
 
   var current = location.pathname.split("/").pop() || "index.html";
