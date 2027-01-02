@@ -91,3 +91,13 @@
     im.loading = "eager"; im.addEventListener("load", fit);
   });
 })();
+
+/* Printing / Save as PDF: load every photo first, since photos lower on the page normally load only
+   when scrolled to. Also start loading them quietly a few seconds after the page opens. */
+(function () {
+  function loadAll() {
+    document.querySelectorAll('img[loading="lazy"]').forEach(function (im) { im.loading = "eager"; });
+  }
+  window.addEventListener("beforeprint", loadAll);
+  window.addEventListener("load", function () { setTimeout(loadAll, 2500); });
+})();

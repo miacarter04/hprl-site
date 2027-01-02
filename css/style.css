@@ -554,3 +554,14 @@ h2,.about-page h2{font-size:clamp(26px,2.6vw,32px)}
 .research-home>.wrap::before{content:"";display:block;border-top:1px solid var(--line);margin-bottom:clamp(40px,5vw,64px)}
 .research-home .r-head h2.home-h{margin:0 0 22px}
 
+
+/* Printing / Save as PDF (Cmd+P): keep photos and colors, and don't split cards or circles across pages */
+@media print{
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .site-header{position:static !important;box-shadow:none}
+  .menu-btn{display:none !important}
+  .r-card,.event-card,.person,.director,.r-area,.outreach-block .o-row,.news-box li,.pub-list li{break-inside:avoid}
+  .r-card::before{opacity:0 !important}
+  .r-more,.event-hover{display:none !important}
+  .r-card .r-sub{opacity:.95 !important;max-height:none !important;margin-top:8px !important}
+}
