@@ -92,7 +92,7 @@
   <section class="section research-home">
     <div class="wrap">
       <div class="r-head">
-        <h2>Research</h2>
+        <h2 class="home-h">Research</h2>
         <div class="r-head-text">
           <p class="r-intro">We are advancing synergistic research at the intersection of biomechanics, robotics, and artificial intelligence&mdash;accelerating transformative solutions from large-scale human and robot motion benchmarks and musculoskeletal digital twins to whole-body human performance, rehabilitation robotics, and adaptive wearable systems.</p>
           <a class="r-explore" href="research.html"><span aria-hidden="true">&#10230;</span> Explore our research</a>
@@ -170,7 +170,7 @@
   <!-- EVENTS: 1x3 grid. Click a photo to open the gallery (js/lightbox.js) -->
   <section class="section soft">
     <div class="wrap">
-      <h2>Featured Events</h2>
+      <h2 class="home-h">Featured Events</h2>
       <div class="events-grid">
       <article class="event-card">
         <button class="event-media contain" type="button" data-gallery="images/events/arso.jpg" data-title="IEEE ARSO 2027" aria-label="Open IEEE ARSO 2027 photos (1)">
@@ -207,7 +207,7 @@
   <!-- Recent publications -->
   <section class="section">
     <div class="wrap">
-      <h2>Recent publications</h2>
+      <h2 class="home-h">Recent publications</h2>
       <p class="note">Note: * Asterisk indicates corresponding author. <u>Underline</u> indicates graduate students advised. &dagger; Dagger indicates undergraduate students advised.</p>
       <ul class="pub-list">
           <li>W. Chong, <u>G. Li</u>, F. Billi, O. Khatib, and <strong>E. Demircan*</strong>. Antalgic Gait Synthesis: Balancing Posture and Muscle Dynamics for Pain-Free Motion via Musculoskeletal Models and Operational Space Control Training. <em>International Symposium on Robotics Research (ISRR)</em>, Malacca, 2026.</li>
@@ -224,7 +224,7 @@
   <!-- Teaching -->
   <section class="section soft">
     <div class="wrap">
-      <h2>Teaching</h2>
+      <h2 class="home-h">Teaching</h2>
       <div class="teach-cols">
         <div>
           <h3>Graduate</h3>
@@ -276,10 +276,10 @@
       var q=g.getBoundingClientRect(), vw=document.documentElement.clientWidth;
       var vis=Math.min(q.right,vw)-q.left;                  /* visible width */
       /* Motion trail of the throw (homepage_3_trail.webp, 900 x 1024), chosen by Dr. Demircan.
-         Sized to about 85% of the circle's height so it fills the circle, centered in the part of
+         Sized to about 78% of the circle's height so it fills the circle, centered in the part of
          the circle that is on screen (a touch right of center). */
-      var R=1024/900, th=q.height*0.85, tw=th/R;
-      if(tw>vis*0.95){ tw=vis*0.95; th=tw*R; }
+      var R=1024/900, th=q.height*0.78, tw=th/R;
+      if(tw>vis*0.88){ tw=vis*0.88; th=tw*R; }
       var left=(vis-tw)/2+vis*0.04, top=(q.height-th)/2+q.height*0.01;
       g.style.setProperty('--rw',tw+'px');
       g.style.setProperty('--rl',left+'px');

@@ -4,7 +4,7 @@
    ========================================================= */
 (function () {
   // Shown at the bottom of every page. Change this whenever you publish updates.
-  var LAST_UPDATED = "December 2026";
+  var LAST_UPDATED = "January 2027";
 
   // The menu: [label, file]. Add, remove or reorder pages here.
   var PAGES = [
@@ -61,14 +61,16 @@
   });
 })();
 
-/* Outreach section (Outreach + Research pages): size the two stacked photos so their
-   total height matches the "Outreach" paragraph next to them. Both photos keep their
-   full shape; only the width of the photo column changes. Phones stack everything instead. */
+/* Outreach section (Outreach + Research pages): size the two stacked photos from the height of the
+   "Outreach" paragraph at its normal reading width (both photos keep their full shape), then let the
+   paragraph run to the right edge so it ends where the VR photo below it ends. Phones stack instead. */
 (function () {
   function fit() {
     document.querySelectorAll(".outreach-block .o-row.o-flip").forEach(function (row) {
       var text = row.querySelector(".o-text"), stack = row.querySelector(".o-stack");
       if (!text || !stack) return;
+      var para = text.querySelector("p");
+      if (para) para.style.maxWidth = "";                /* measure at the normal reading width */
       if (window.innerWidth <= 820) { row.style.gridTemplateColumns = ""; return; }
       var imgs = stack.querySelectorAll("img"), inv = 0;
       for (var i = 0; i < imgs.length; i++) {
@@ -80,6 +82,7 @@
       var h = text.getBoundingClientRect().height - top - gap * (imgs.length - 1);
       var w = Math.max(260, Math.min(h / inv, row.clientWidth * 0.5));
       row.style.gridTemplateColumns = w + "px minmax(0,1fr)";
+      if (para) para.style.maxWidth = "none";            /* then run the text to the right edge */
     });
   }
   window.addEventListener("load", fit);
