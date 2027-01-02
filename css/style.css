@@ -564,4 +564,7 @@ h2,.about-page h2{font-size:clamp(26px,2.6vw,32px)}
   .r-card::before{opacity:0 !important}
   .r-more,.event-hover{display:none !important}
   .r-card .r-sub{opacity:.95 !important;max-height:none !important;margin-top:8px !important}
+  /* hero circles: fixed positions on paper instead of the screen-fitting script */
+  .hero .c-left.has-photo{background-size:64% auto !important;background-position:100% 45% !important}
+  .hero .c-right-big.has-photo::before{background-size:50% auto !important;background-position:24% 38% !important}
 }
