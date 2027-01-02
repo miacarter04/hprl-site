@@ -60,3 +60,31 @@
     btn.setAttribute("aria-expanded", open);
   });
 })();
+
+/* Outreach section (Outreach + Research pages): size the two stacked photos so their
+   total height matches the "Outreach" paragraph next to them. Both photos keep their
+   full shape; only the width of the photo column changes. Phones stack everything instead. */
+(function () {
+  function fit() {
+    document.querySelectorAll(".outreach-block .o-row.o-flip").forEach(function (row) {
+      var text = row.querySelector(".o-text"), stack = row.querySelector(".o-stack");
+      if (!text || !stack) return;
+      if (window.innerWidth <= 820) { row.style.gridTemplateColumns = ""; return; }
+      var imgs = stack.querySelectorAll("img"), inv = 0;
+      for (var i = 0; i < imgs.length; i++) {
+        if (!imgs[i].naturalWidth) return;               /* wait until loaded */
+        inv += imgs[i].naturalHeight / imgs[i].naturalWidth;
+      }
+      var gap = parseFloat(getComputedStyle(stack).rowGap) || 0;
+      var top = parseFloat(getComputedStyle(stack).marginTop) || 0;
+      var h = text.getBoundingClientRect().height - top - gap * (imgs.length - 1);
+      var w = Math.max(260, Math.min(h / inv, row.clientWidth * 0.5));
+      row.style.gridTemplateColumns = w + "px minmax(0,1fr)";
+    });
+  }
+  window.addEventListener("load", fit);
+  window.addEventListener("resize", fit);
+  document.querySelectorAll(".outreach-block .o-stack img").forEach(function (im) {
+    im.loading = "eager"; im.addEventListener("load", fit);
+  });
+})();
