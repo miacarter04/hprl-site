@@ -568,3 +568,8 @@ h2,.about-page h2{font-size:clamp(26px,2.6vw,32px)}
   .hero .c-left.has-photo{background-size:64% auto !important;background-position:100% 45% !important}
   .hero .c-right-big.has-photo::before{background-size:50% auto !important;background-position:24% 38% !important}
 }
+
+/* Phones: Menu pill sits a little higher with room above the header line */
+@media(max-width:820px){.site-header .wrap{row-gap:2px}.menu-btn{margin:10px 0}}  /* equal space above and below: centered on one row, clear of the line when it wraps */
+/* Phones: tagline centered in the space between the top and bottom circles (the play button that sat below it is gone) */
+@media(max-width:640px){.hero h1{top:44.7%;transform:translateY(-50%)}}
